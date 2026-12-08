@@ -1,16 +1,18 @@
-## Hi there 👋
+# ReneGagnon
+Je suis étudiant en Réseaux et sécurité au Cégep Ahuntsic.
+## A propos de moi
+Je suis dans ma premiere année en réseautique et j'ai appris les choses ci dessous
+## Compétences
+- Linux
+- Java
+- GitHub
+- Bash
+- J'aime principalement **Linux**
 
-<!--
-**PatricioBurga/PatricioBurga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Mes 3 commandes linux favorites
+- ls
+- pwd
+- mkdir
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Mon profile LinkdIn
+https://www.linkedin.com/in/ren%C3%A9-patricio-g-b8606b455/
